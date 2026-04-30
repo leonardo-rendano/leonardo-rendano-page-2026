@@ -1,4 +1,3 @@
-import { ExternalLink } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 
 const projects = [
@@ -7,7 +6,8 @@ const projects = [
     description: "Plataforma para busca de pontos de coleta",
     image: "/projects/ecoleta.jpeg",
     stack: ["React", "HTML", "JavascriptScript", "CSS"],
-    github: "#",
+    github:
+      "https://github.com/leonardo-rendano/Projeto-ECOLETA-Next-Level-Week-Rocketseat",
     demo: "#",
   },
   {
@@ -15,7 +15,7 @@ const projects = [
     description: "Sistema de dashboard de uma pizzaria .",
     image: "/projects/pizza-shop-dashboard.png",
     stack: ["Next.js", "Next", "Radix UI"],
-    github: "#",
+    github: "https://github.com/leonardo-rendano/pizza-shop",
     demo: "#",
   },
   {
@@ -24,7 +24,7 @@ const projects = [
       "Aplicação que simula o spotify web em uma versão simplificada.",
     image: "/projects/obotify.png",
     stack: ["Node.js", "NestJS", "MongoDB", "React", "Vite", "Typescript"],
-    github: "#",
+    github: "https://github.com/leonardo-rendano/OBotify-Frontend",
     demo: "#",
   },
 ];
@@ -78,15 +78,6 @@ export function Projects() {
                   >
                     <FaGithub size={16} />
                     Código
-                  </a>
-
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    className="flex items-center gap-2 text-sm text-zinc-400 hover:text-white transition"
-                  >
-                    <ExternalLink size={16} />
-                    Demo
                   </a>
                 </div>
               </div>
